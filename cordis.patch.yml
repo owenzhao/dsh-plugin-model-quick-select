@@ -1,0 +1,6 @@
+# Model quick select bundle: one Host row (an empty apply, the package needs a
+# Host face) and the browser half declared by package.json `dsh.client`, which
+# shadows the shipped composer model seat in the same slot.
+- insert:
+    - id: model-quick-select
+      name: dsh-plugin-model-quick-select

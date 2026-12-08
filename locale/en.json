@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model quick select",
+    "description": "Replaces the composer model menu with one that opens on your frequently used models and keeps the reasoning effort you last chose when you switch models."
+  },
+  "menu.frequent": "Frequently used"
+}
