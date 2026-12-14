@@ -18,7 +18,8 @@
     "icon.svg",
     "cordis.patch.yml",
     "README.md",
-    "README.zh.md"
+    "README.zh.md",
+    "LICENSE"
   ],
   "keywords": [
     "deepseek-harness",
@@ -39,5 +40,13 @@
     "client": {
       "platform": "web"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owenzhao/dsh-plugin-model-quick-select.git"
+  },
+  "homepage": "https://github.com/owenzhao/dsh-plugin-model-quick-select#readme",
+  "bugs": {
+    "url": "https://github.com/owenzhao/dsh-plugin-model-quick-select/issues"
   }
 }
