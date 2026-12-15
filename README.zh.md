@@ -1,10 +1,14 @@
 # dsh-plugin-model-quick-select（模型快捷选择）
 
+简体中文 | [English](./README.md)
+
 > [DSH 插件总览](https://owenzhao.github.io/dsh-plugins/) · 我的 DeepSeek Harness 插件合集
 
-[English](README.md) | 中文
-
 把输入框右下角的模型菜单整个换掉：打开就是「置顶」和「常用」模型，思考强度**按模型分别记住**。
+
+![DSH 的模型快捷选择菜单：置顶与常用分区](docs/screenshot.png)
+
+*macOS 真机截图：模型菜单的「置顶」与「常用」。*
 
 ## 改了什么
 

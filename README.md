@@ -1,10 +1,14 @@
 # dsh-plugin-model-quick-select
 
+[简体中文](./README.zh.md) | English
+
 > [DSH Plugins](https://owenzhao.github.io/dsh-plugins/) · my DeepSeek Harness plugin collection
 
-English | [中文](README.zh.md)
-
 Replaces the composer's model seat (`conversation.input.model`) with a menu that opens on a **Pinned** section followed by **Frequently used**, below a search field, and remembers reasoning effort **per model**.
+
+![The model quick select menu in DSH with Pinned and Frequently used sections](docs/screenshot.png)
+
+*Real macOS app screenshot: the model menu with Pinned and Frequently used sections.*
 
 ## What it changes
 
