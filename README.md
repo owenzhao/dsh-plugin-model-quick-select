@@ -10,6 +10,14 @@ Replaces the composer's model seat (`conversation.input.model`) with a menu that
 
 *Real macOS app screenshot: the model menu with Pinned and Frequently used sections.*
 
+## Install
+
+```sh
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-model-quick-select
+```
+
+Or open **Plugins → Install** in DSH and enter the package name.
+
 ## What it changes
 
 - **Pinned models on top.** Every model row has a pin button, and a pin records the model **and the effort that row showed when you pinned it**. Pinning Max and then pinning High gives two rows for the same model, side by side. A pin also never drifts: changing the current selection's effort afterwards leaves the pinned row exactly as it was. Pinned rows open the menu under a **Pinned** heading, in the order you pinned them, and clicking one selects that model at that level. Pins live in the same Host state file as the ranking, so they survive a restart, and a pinned model is never dropped by the ranking's shortlist pruning.

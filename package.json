@@ -1,6 +1,6 @@
 {
   "name": "@owenzhao_is_here/dsh-model-quick-select",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Composer model menu for DeepSeek Harness with pinned and frequently-used sections on top, and model switches that keep the reasoning effort you last chose.",
   "type": "module",
   "main": "lib/index.js",
