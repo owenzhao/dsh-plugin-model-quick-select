@@ -1,4 +1,4 @@
-# dsh-plugin-model-quick-select
+# @owenzhao/dsh-model-quick-select
 
 [简体中文](./README.zh.md) | English
 

@@ -3,4 +3,4 @@
 # shadows the shipped composer model seat in the same slot.
 - insert:
     - id: model-quick-select
-      name: dsh-plugin-model-quick-select
+      name: "@owenzhao/dsh-model-quick-select"
