@@ -1,4 +1,4 @@
-# @owenzhao/dsh-model-quick-select（模型快捷选择）
+# @owenzhao_is_here/dsh-model-quick-select（模型快捷选择）
 
 简体中文 | [English](./README.md)
 

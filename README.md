@@ -1,4 +1,4 @@
-# @owenzhao/dsh-model-quick-select
+# @owenzhao_is_here/dsh-model-quick-select
 
 [简体中文](./README.zh.md) | English
 
