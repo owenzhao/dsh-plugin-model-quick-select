@@ -4,5 +4,7 @@
     "description": "替换输入框的模型菜单：打开就是置顶和常用模型，并且切换模型时沿用上次设定的思考强度。"
   },
   "menu.pinned": "置顶",
-  "menu.frequent": "常用"
+  "menu.frequent": "常用",
+  "price.half": "空闲时段（半价）",
+  "price.peak": "高峰时段（原价）"
 }

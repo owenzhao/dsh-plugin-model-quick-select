@@ -4,5 +4,7 @@
     "description": "Replaces the composer model menu with one that opens on your pinned and frequently used models and keeps the reasoning effort you last chose when you switch models."
   },
   "menu.pinned": "Pinned",
-  "menu.frequent": "Frequently used"
+  "menu.frequent": "Frequently used",
+  "price.half": "Off-peak (half price)",
+  "price.peak": "Peak (full price)"
 }
