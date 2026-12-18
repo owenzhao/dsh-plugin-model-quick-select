@@ -77,19 +77,22 @@ test("the holiday list covers all 62 off days in the 2026 and 2027 notices", () 
 	assert.equal(count, 62);
 });
 
-test("the next change is the next boundary, across weekends and a long holiday", () => {
-	const { nextChange } = loadPricePeriod();
+test("the price check waits for the next whole hour", () => {
+	const { nextCheckDelay } = loadPricePeriod();
+	const hour = 60 * 60 * 1000;
 	const cases = [
-		["2026-12-18T08:00:00", "2026-12-18T09:00:00"],
-		["2026-12-18T11:30:00", "2026-12-18T12:00:00"],
-		["2026-12-18T12:30:00", "2026-12-18T14:00:00"],
-		["2026-12-18T17:30:00", "2026-12-18T18:00:00"],
-		["2026-12-18T18:30:00", "2026-12-21T09:00:00"],
-		["2026-09-30T18:30:00", "2026-10-08T09:00:00"],
-		["2027-02-13T18:30:00", "2027-02-15T09:00:00"]
+		["2026-12-18T17:00:00", hour],
+		["2026-12-18T17:59:50", 10 * 1000],
+		["2026-12-18T18:00:00", hour],
+		["2027-02-15T08:30:00", 30 * 60 * 1000]
 	];
-	for (const [from, to] of cases) {
-		assert.equal(nextChange(beijing(from)), beijing(to), from);
+	for (const [from, delay] of cases) {
+		assert.equal(nextCheckDelay(beijing(from)), delay, from);
+	}
+	for (const from of ["2026-09-30T18:30:00", "2027-02-13T18:30:00"]) {
+		const delay = nextCheckDelay(beijing(from));
+		assert.ok(delay > 0 && delay <= hour, from);
+		assert.equal((beijing(from) + delay) % hour, 0, from);
 	}
 });
 
